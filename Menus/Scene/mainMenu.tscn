@@ -109,10 +109,10 @@ offset_bottom = 40.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1667787286]
 custom_minimum_size = Vector2(200.375, 0)
-offset_left = 66.0
-offset_top = 277.0
-offset_right = 318.0
-offset_bottom = 649.0
+offset_left = 1167.0
+offset_top = 749.0
+offset_right = 2573.0
+offset_bottom = 2444.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme = ExtResource("7_ruq82")
@@ -122,6 +122,7 @@ alignment = 1
 layout_mode = 2
 size_flags_vertical = 4
 theme = null
+theme_override_font_sizes/font_size = 47
 text = "Load Game"
 script = ExtResource("9_2y11g")
 scene_to_change_to = "res://Rooms/doorwaytoschool.tscn"
@@ -131,6 +132,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
 theme = null
+theme_override_font_sizes/font_size = 47
 text = "New Game"
 script = ExtResource("10_iyni4")
 
@@ -139,6 +141,7 @@ visible = false
 layout_mode = 2
 size_flags_vertical = 4
 theme = ExtResource("7_ruq82")
+theme_override_font_sizes/font_size = 47
 text = "Clear Save
 "
 script = ExtResource("11_yv26u")
@@ -146,22 +149,25 @@ script = ExtResource("11_yv26u")
 [node name="Settings" type="Button" parent="VBoxContainer" unique_id=1242386998]
 layout_mode = 2
 theme = ExtResource("7_ruq82")
+theme_override_font_sizes/font_size = 47
 text = "Settings"
 script = ExtResource("12_iyni4")
 
-[node name="Settings2" type="Button" parent="VBoxContainer" unique_id=547605082]
+[node name="QuitGame" type="Button" parent="VBoxContainer" unique_id=547605082]
 layout_mode = 2
 theme = ExtResource("7_ruq82")
+theme_override_font_sizes/font_size = 47
 text = "Quit Game"
 script = ExtResource("8_moqgf")
 
 [node name="Label" type="Label" parent="." unique_id=949098495]
-offset_left = 26.0
-offset_top = 313.0
-offset_right = 484.0
-offset_bottom = 380.0
+offset_left = 1396.0
+offset_top = 646.0
+offset_right = 2376.0
+offset_bottom = 788.0
 theme = ExtResource("7_ruq82")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 103
 text = "Point And Click Test"
 
 [node name="Settings" parent="." unique_id=1122731610 instance=ExtResource("13_j1hb8")]
@@ -219,4 +225,4 @@ script = ExtResource("14_uu0yw")
 
 [connection signal="pressed" from="VBoxContainer/Clear Save" to="VBoxContainer/Clear Save" method="_on_pressed"]
 [connection signal="pressed" from="VBoxContainer/Settings" to="VBoxContainer/Settings" method="_on_pressed"]
-[connection signal="pressed" from="VBoxContainer/Settings2" to="VBoxContainer/Settings2" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitGame" to="VBoxContainer/QuitGame" method="_on_pressed"]
