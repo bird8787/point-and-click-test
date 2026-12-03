@@ -20,8 +20,8 @@ extends Control
 @onready var inventory_visiual: HBoxContainer = $Inventory/ScrollContainer/InventoryVisiual
 
 @onready var rooms = [
-	"res://Rooms/outSide.tscn",
-	"res://Rooms/insideHouse.tscn"
+	"res://Rooms/doorwaytoschool.tscn",
+	"res://Rooms/infinitehallway.tscn"
 
 ]
 

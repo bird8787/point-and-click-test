@@ -1,11 +1,7 @@
 extends Button
 @export var scene_to_change_to: String
 
-@onready var rooms = [
-	"res://Rooms/outSide.tscn",
-	"res://Rooms/insideHouse.tscn"
 
-]
 
 @onready var clear_save: Button = $"../../../../VBoxContainer/Clear Save"
 
@@ -15,7 +11,8 @@ func _on_pressed() -> void:
 	
 	
 	var save = getJsonAsDict("user://saveState.json")
-	scene_to_change_to = rooms[save["room"]]
+	print("PRRR")
+	scene_to_change_to = GlobalCustom.rooms[save["room"]]
 	#var scene_to_change_to = change_scene.resource_path
 	print("dawdwad")
 	print(scene_to_change_to)

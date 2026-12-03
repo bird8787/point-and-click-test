@@ -124,7 +124,7 @@ size_flags_vertical = 4
 theme = null
 text = "Load Game"
 script = ExtResource("9_2y11g")
-scene_to_change_to = "res://Rooms/outSide.tscn"
+scene_to_change_to = "res://Rooms/doorwaytoschool.tscn"
 
 [node name="NewGame" parent="VBoxContainer" unique_id=2099631047 instance=ExtResource("8_fpq2e")]
 layout_mode = 2
@@ -206,6 +206,7 @@ size_flags_vertical = 4
 theme = null
 text = "Yes"
 script = ExtResource("13_iyni4")
+scene_to_change_to = null
 
 [node name="Deny" parent="NewGameConform/VBoxContainer/HBoxContainer" unique_id=537992841 instance=ExtResource("8_fpq2e")]
 custom_minimum_size = Vector2(100, 0)

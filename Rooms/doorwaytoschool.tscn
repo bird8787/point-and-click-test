@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cgk24vhxn2scn"]
+
+[ext_resource type="Texture2D" uid="uid://c27jg0fstot0a" path="res://assets/rooms/School_Door.png" id="1_vt41f"]
+[ext_resource type="PackedScene" uid="uid://nnfo5ij8ag6q" path="res://World/Buttons/Scenes/change_scene.tscn" id="2_xjt80"]
+[ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="3_7dh1e"]
+
+[node name="Node2D" type="Node2D" unique_id=1776685276]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1049450544]
+position = Vector2(1900, 1200)
+texture = ExtResource("1_vt41f")
+
+[node name="Button" parent="." unique_id=1954597902 node_paths=PackedStringArray("gui_node") instance=ExtResource("2_xjt80")]
+offset_left = 876.0
+offset_top = 1204.0
+offset_right = 1254.0
+offset_bottom = 1420.0
+scene_to_change_to = "res://Rooms/infinitehallway.tscn"
+gui_node = NodePath("../Gui")
+metadata/_edit_use_anchors_ = true
+
+[node name="Gui" parent="." unique_id=1915369184 instance=ExtResource("3_7dh1e")]

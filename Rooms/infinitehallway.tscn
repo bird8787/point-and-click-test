@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dtyomeprnol4n"]
+
+[ext_resource type="Texture2D" uid="uid://qq558et8d81u" path="res://assets/rooms/Hallway.png" id="1_3yipl"]
+[ext_resource type="PackedScene" uid="uid://nnfo5ij8ag6q" path="res://World/Buttons/Scenes/change_scene.tscn" id="2_mwqts"]
+[ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="3_r2qrv"]
+
+[node name="Node2D" type="Node2D" unique_id=1331628199]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1609627403]
+position = Vector2(1900, 1200)
+texture = ExtResource("1_3yipl")
+
+[node name="Button" parent="." unique_id=1954597902 node_paths=PackedStringArray("gui_node") instance=ExtResource("2_mwqts")]
+offset_left = 2314.0
+offset_top = 1156.0
+offset_right = 2692.0
+offset_bottom = 1372.0
+scene_to_change_to = "res://Rooms/schoollibrary.tscn"
+gui_node = NodePath("../Gui")
+metadata/_edit_use_anchors_ = true
+
+[node name="Gui" parent="." unique_id=1915369184 instance=ExtResource("3_r2qrv")]

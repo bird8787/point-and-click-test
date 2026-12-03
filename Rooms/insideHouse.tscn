@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="8_3dyd2"]
 
 [node name="Node2D" type="Node2D" unique_id=1124572050]
+position = Vector2(-1, -2)
 script = ExtResource("1_y7s1v")
 
 [node name="PexelsJvdm1457842" type="Sprite2D" parent="." unique_id=1738569940]
@@ -23,6 +24,7 @@ offset_right = 1151.0
 offset_bottom = 333.0
 scene_to_change_to = "res://Rooms/outSide.tscn"
 gui_node = NodePath("../Gui")
+metadata/_edit_use_anchors_ = true
 
 [node name="TV" parent="." unique_id=283229152 node_paths=PackedStringArray("gui_node") groups=["Persist"] instance=ExtResource("5_y7s1v")]
 offset_left = 116.0
@@ -35,6 +37,7 @@ gui_node = NodePath("../Gui")
 diologuePath = "res://diologe/timelines/getTv.dtl"
 imagePath = "res://assets/items/TvItem.png"
 look_diologue_path = "res://diologe/items/TvLook.dtl"
+metadata/_edit_use_anchors_ = true
 
 [node name="Pillow" parent="." unique_id=1255802542 node_paths=PackedStringArray("gui_node") instance=ExtResource("5_y7s1v")]
 offset_left = 799.0
@@ -48,8 +51,10 @@ gui_node = NodePath("../Gui")
 diologuePath = "res://diologe/timelines/getPillow.dtl"
 imagePath = "res://assets/items/PillowItem.png"
 look_diologue_path = "res://diologe/items/PillowLook.dtl"
+metadata/_edit_use_anchors_ = true
 
 [node name="Gui" parent="." unique_id=1702797095 instance=ExtResource("8_3dyd2")]
+metadata/_edit_use_anchors_ = true
 
 [node name="Piano" type="Sprite2D" parent="." unique_id=843044624]
 position = Vector2(600.0001, 399.00006)
@@ -74,3 +79,4 @@ gui_node = NodePath("../../Gui")
 diologuePath = "res://diologe/timelines/noteSheet.dtl"
 imagePath = "res://assets/items/NoteSheet.png"
 look_diologue_path = "res://diologe/items/noteSheetLook1.dtl"
+metadata/_edit_use_anchors_ = true

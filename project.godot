@@ -22,6 +22,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 Dialogic="*uid://ds2q0uclmolvu"
+Global="*uid://d13lchefm5ghv"
 
 [dialogic]
 
@@ -49,6 +50,8 @@ glossary/default_case_sensitive=true
 
 [display]
 
+window/size/viewport_width=3800
+window/size/viewport_height=2400
 window/stretch/mode="canvas_items"
 
 [editor]
