@@ -7,16 +7,17 @@
 [node name="Node2D" type="Node2D" unique_id=1776685276]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1049450544]
-position = Vector2(1900, 1200)
+position = Vector2(475.0001, 300.00003)
+scale = Vector2(0.25000003, 0.25000003)
 texture = ExtResource("1_vt41f")
 
 [node name="Button" parent="." unique_id=1954597902 node_paths=PackedStringArray("gui_node") instance=ExtResource("2_xjt80")]
-offset_left = 876.0
-offset_top = 1204.0
-offset_right = 1254.0
-offset_bottom = 1420.0
+offset_left = 131.0
+offset_top = 28.0
+offset_right = 446.0
+offset_bottom = 527.0
 scene_to_change_to = "res://Rooms/infinitehallway.tscn"
 gui_node = NodePath("../Gui")
-metadata/_edit_use_anchors_ = true
 
 [node name="Gui" parent="." unique_id=1915369184 instance=ExtResource("3_7dh1e")]
+visible = false

@@ -7,16 +7,17 @@
 [node name="Node2D" type="Node2D" unique_id=1331628199]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1609627403]
-position = Vector2(1900, 1200)
+position = Vector2(475.00006, 300)
+scale = Vector2(0.25000003, 0.25)
 texture = ExtResource("1_3yipl")
 
 [node name="Button" parent="." unique_id=1954597902 node_paths=PackedStringArray("gui_node") instance=ExtResource("2_mwqts")]
-offset_left = 2314.0
-offset_top = 1156.0
-offset_right = 2692.0
-offset_bottom = 1372.0
+offset_left = 590.0
+offset_top = 90.0
+offset_right = 652.0
+offset_bottom = 458.0
 scene_to_change_to = "res://Rooms/schoollibrary.tscn"
 gui_node = NodePath("../Gui")
-metadata/_edit_use_anchors_ = true
 
 [node name="Gui" parent="." unique_id=1915369184 instance=ExtResource("3_r2qrv")]
+visible = false

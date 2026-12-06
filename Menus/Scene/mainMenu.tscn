@@ -109,10 +109,14 @@ offset_bottom = 40.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1667787286]
 custom_minimum_size = Vector2(200.375, 0)
-offset_left = 1167.0
-offset_top = 749.0
-offset_right = 2573.0
-offset_bottom = 2444.0
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 11.0
+offset_top = 54.0
+offset_right = 721.0
+offset_bottom = 567.0
+grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme = ExtResource("7_ruq82")
@@ -161,10 +165,10 @@ text = "Quit Game"
 script = ExtResource("8_moqgf")
 
 [node name="Label" type="Label" parent="." unique_id=949098495]
-offset_left = 1396.0
-offset_top = 646.0
-offset_right = 2376.0
-offset_bottom = 788.0
+offset_left = 13.0
+offset_top = 22.0
+offset_right = 993.0
+offset_bottom = 164.0
 theme = ExtResource("7_ruq82")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 103

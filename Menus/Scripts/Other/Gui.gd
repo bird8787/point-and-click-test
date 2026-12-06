@@ -144,6 +144,7 @@ func _ready() -> void:
 	panel.visible  = false
 	panel_2.visible = false
 	grid_container.visible = false
+	self.visible = true
 	autoSave()
 	generateInventory()
 

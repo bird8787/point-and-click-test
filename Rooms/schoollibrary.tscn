@@ -2,11 +2,20 @@
 
 [ext_resource type="Texture2D" uid="uid://cn0eolxyxbaql" path="res://assets/rooms/Library.png" id="1_o1fxg"]
 [ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="2_eryxx"]
+[ext_resource type="PackedScene" uid="uid://ddmsbkauga5em" path="res://World/Buttons/Scenes/diologe.tscn" id="3_l4fs4"]
 
 [node name="Node2D" type="Node2D" unique_id=1132507839]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1023081956]
-position = Vector2(1900, 1200)
+position = Vector2(475.00003, 300)
+scale = Vector2(0.24999999, 0.25000003)
 texture = ExtResource("1_o1fxg")
 
 [node name="Gui" parent="." unique_id=1915369184 instance=ExtResource("2_eryxx")]
+
+[node name="Diologe" parent="." unique_id=2026433806 instance=ExtResource("3_l4fs4")]
+offset_left = 804.0
+offset_top = 261.0
+offset_right = 938.0
+offset_bottom = 397.0
+diologe_path = "res://diologe/timelines/librarian1.dtl"

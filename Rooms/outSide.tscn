@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://djyamxe5mbmy4" path="res://assets/rooms/bliss.jpg" id="1_7mycd"]
 [ext_resource type="Script" uid="uid://bwbpy0qnu630i" path="res://World/Buttons/Scipts/change_scene.gd" id="1_lquwl"]
 [ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bmt1f0lplfs4h" path="res://World/Buttons/Scenes/item.tscn" id="4_tgq1r"]
 
 [node name="Node2D" type="Node2D" unique_id=1928082867]
 
@@ -22,5 +23,14 @@ scene_to_change_to = "res://Rooms/insideHouse.tscn"
 gui_node = NodePath("../Gui")
 
 [node name="Gui" parent="." unique_id=1374064453 instance=ExtResource("3_h2yge")]
+
+[node name="Item" parent="." unique_id=283229152 node_paths=PackedStringArray("gui_node") instance=ExtResource("4_tgq1r")]
+offset_left = 214.0
+offset_top = 186.0
+offset_right = 369.0
+offset_bottom = 266.0
+gui_node = NodePath("../Gui")
+diologuePath = "res://diologe/timelines/rock.dtl"
+imagePath = "IMAMGE Path"
 
 [connection signal="pressed" from="ChangeScene" to="ChangeScene" method="_on_pressed"]

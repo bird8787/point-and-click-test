@@ -28,7 +28,8 @@ Global="*uid://d13lchefm5ghv"
 
 directories/dch_directory={
 "TestCharacter": "res://diologe/characters/TestCharacter.dch",
-"You": "res://diologe/characters/You.dch"
+"You": "res://diologe/characters/You.dch",
+"librarian": "res://diologe/characters/librarian.dch"
 }
 directories/dtl_directory={
 "PillowLook": "res://diologe/items/PillowLook.dtl",
@@ -36,8 +37,10 @@ directories/dtl_directory={
 "TvLook": "res://diologe/items/TvLook.dtl",
 "getPillow": "res://diologe/timelines/getPillow.dtl",
 "getTv": "res://diologe/timelines/getTv.dtl",
+"librarian1": "res://diologe/timelines/librarian1.dtl",
 "noteSheet": "res://diologe/timelines/noteSheet.dtl",
-"noteSheetLook1": "res://diologe/items/noteSheetLook1.dtl"
+"noteSheetLook1": "res://diologe/items/noteSheetLook1.dtl",
+"rock": "res://diologe/timelines/rock.dtl"
 }
 layout/style_directory={
 "": "res://diologe/styles/DefaultStyle.tres",
@@ -50,8 +53,8 @@ glossary/default_case_sensitive=true
 
 [display]
 
-window/size/viewport_width=3800
-window/size/viewport_height=2400
+window/size/viewport_width=950
+window/size/viewport_height=600
 window/stretch/mode="canvas_items"
 
 [editor]

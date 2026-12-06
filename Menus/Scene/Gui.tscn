@@ -12,37 +12,34 @@
 
 [node name="Gui" type="Control" unique_id=1915369184]
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -1.0
-offset_top = 1.0
-offset_right = -1.0
-offset_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = 0
+size_flags_horizontal = 2
+size_flags_vertical = 6
 script = ExtResource("1_2fww6")
 
 [node name="Panel2" type="Panel" parent="." unique_id=804675899]
+visible = false
 layout_mode = 0
 offset_left = 9.0
 offset_top = 6.0
-offset_right = 786.0
-offset_bottom = 237.0
+offset_right = 594.0
+offset_bottom = 203.0
 
 [node name="Panel" type="Panel" parent="." unique_id=851181225]
+visible = false
 layout_mode = 0
-offset_left = 807.0
-offset_top = 6.0
-offset_right = 1145.0
-offset_bottom = 342.0
+offset_left = 604.0
+offset_top = 9.0
+offset_right = 942.0
+offset_bottom = 345.0
 
 [node name="GridContainer" type="GridContainer" parent="." unique_id=1755209712]
+visible = false
 layout_mode = 0
-offset_left = 825.0
-offset_top = 25.0
-offset_right = 1125.0
-offset_bottom = 325.0
+offset_left = 622.0
+offset_top = 28.0
+offset_right = 922.0
+offset_bottom = 328.0
 columns = 2
 
 [node name="ColorRect" type="ColorRect" parent="GridContainer" unique_id=1985956094]
@@ -66,6 +63,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Inventory" type="RichTextLabel" parent="." unique_id=969181818]
+visible = false
 layout_mode = 0
 offset_left = 15.0
 offset_top = 12.0
@@ -76,8 +74,8 @@ theme = SubResource("Theme_oerka")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Inventory" unique_id=1296356548]
 layout_mode = 0
-offset_right = 764.0
-offset_bottom = 216.0
+offset_right = 572.0
+offset_bottom = 186.0
 
 [node name="InventoryVisiual" type="HBoxContainer" parent="Inventory/ScrollContainer" unique_id=1690078242]
 custom_minimum_size = Vector2(2000, 0)
@@ -134,10 +132,10 @@ layout_mode = 2
 
 [node name="Button" type="Button" parent="." unique_id=1128063704]
 layout_mode = 1
-offset_left = 12.0
-offset_top = 561.0
-offset_right = 382.0
-offset_bottom = 636.0
+offset_left = 7.0
+offset_top = 521.0
+offset_right = 377.0
+offset_bottom = 596.0
 theme_override_font_sizes/font_size = 48
 text = "Open Inventory"
 
@@ -159,10 +157,10 @@ offset_bottom = 754.0
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1745423533]
 visible = false
 layout_mode = 0
-offset_left = 399.0
-offset_top = 177.0
-offset_right = 798.0
-offset_bottom = 650.0
+offset_left = 274.0
+offset_top = 239.0
+offset_right = 673.0
+offset_bottom = 712.0
 script = ExtResource("2_tvdsj")
 
 [node name="Main Menu" parent="VBoxContainer" unique_id=1954597902 node_paths=PackedStringArray("gui_node") instance=ExtResource("3_q02uy")]
@@ -188,10 +186,10 @@ script = ExtResource("4_2fww6")
 
 [node name="Button2" type="Button" parent="." unique_id=1937144312]
 layout_mode = 0
-offset_left = 995.0
-offset_top = 492.0
-offset_right = 1137.0
-offset_bottom = 634.0
+offset_left = 797.0
+offset_top = 443.0
+offset_right = 939.0
+offset_bottom = 585.0
 theme_override_font_sizes/font_size = 64
 text = "***"
 

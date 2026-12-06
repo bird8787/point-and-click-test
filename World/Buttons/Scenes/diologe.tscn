@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ddmsbkauga5em"]
+
+[ext_resource type="Theme" uid="uid://b2lkul0q4f7kt" path="res://assets/themes/change_scene_buttons.tres" id="1_kj5ir"]
+[ext_resource type="Script" uid="uid://e2ghik0ek6oi" path="res://World/Buttons/Scipts/diologe.gd" id="2_d6qy0"]
+
+[node name="Diologe" type="Button" unique_id=2026433806]
+offset_right = 132.0
+offset_bottom = 198.0
+theme = ExtResource("1_kj5ir")
+script = ExtResource("2_d6qy0")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
