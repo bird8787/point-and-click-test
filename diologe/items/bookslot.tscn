@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c0lvxpf3vgstt"]
+
+[ext_resource type="Texture2D" uid="uid://cyjfwpl3x5w6s" path="res://assets/items/TvItem.png" id="1_7kvye"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4dy1g"]
+size = Vector2(75, 335)
+
+[node name="Area2D" type="Area2D" unique_id=1225293263]
+
+[node name="TvItem3" type="Sprite2D" parent="." unique_id=690868832]
+scale = Vector2(0.13780491, 0.5920732)
+texture = ExtResource("1_7kvye")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=822061964]
+position = Vector2(1.5, -2.5)
+shape = SubResource("RectangleShape2D_4dy1g")

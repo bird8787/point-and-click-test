@@ -26,7 +26,6 @@ func _ready():
 			resetUserData()
 	else:
 		resetUserData()
-	pass
 	
 	if saveFile["New"] == 1.0:
 		load_game.disabled = true

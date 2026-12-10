@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cn0eolxyxbaql" path="res://assets/rooms/Library.png" id="1_o1fxg"]
 [ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="2_eryxx"]
 [ext_resource type="PackedScene" uid="uid://ddmsbkauga5em" path="res://World/Buttons/Scenes/diologe.tscn" id="3_l4fs4"]
+[ext_resource type="PackedScene" uid="uid://nnfo5ij8ag6q" path="res://World/Buttons/Scenes/change_scene.tscn" id="4_gfy8v"]
 
 [node name="Node2D" type="Node2D" unique_id=1132507839]
 
@@ -19,3 +20,11 @@ offset_top = 261.0
 offset_right = 938.0
 offset_bottom = 397.0
 diologe_path = "res://diologe/timelines/librarian1.dtl"
+
+[node name="Button" parent="." unique_id=1954597902 node_paths=PackedStringArray("gui_node") instance=ExtResource("4_gfy8v")]
+offset_left = 317.0
+offset_top = 226.0
+offset_right = 466.0
+offset_bottom = 495.0
+scene_to_change_to = "res://Rooms/bookpuzzle.tscn"
+gui_node = NodePath("../Gui")

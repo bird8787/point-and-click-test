@@ -26,7 +26,7 @@ layout_mode = 0
 offset_left = 16.0
 offset_top = 10.0
 offset_right = 224.0
-offset_bottom = 634.0
+offset_bottom = 590.0
 
 [node name="Audio" type="Button" parent="Catagorys" unique_id=1522239816]
 layout_mode = 2

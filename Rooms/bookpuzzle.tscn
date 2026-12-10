@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bcudq7eg7k01r"]
+
+[ext_resource type="Script" uid="uid://dcifmap8qif5y" path="res://Rooms/bookpuzzle.gd" id="1_6wlmq"]
+[ext_resource type="Texture2D" uid="uid://cyjfwpl3x5w6s" path="res://assets/items/TvItem.png" id="1_lwsos"]
+[ext_resource type="PackedScene" uid="uid://bops3nddw0b8f" path="res://Menus/Scene/Gui.tscn" id="2_g1ui2"]
+[ext_resource type="Texture2D" uid="uid://bv0v3ocfcnx7g" path="res://assets/items/NoteSheet.png" id="4_6wlmq"]
+[ext_resource type="PackedScene" uid="uid://c0lvxpf3vgstt" path="res://diologe/items/bookslot.tscn" id="4_c68m4"]
+[ext_resource type="PackedScene" uid="uid://db252x4mext7u" path="res://diologe/items/book.tscn" id="5_1mdtp"]
+
+[node name="Node2D" type="Node2D" unique_id=1840815238]
+script = ExtResource("1_6wlmq")
+
+[node name="Gui" parent="." unique_id=1915369184 instance=ExtResource("2_g1ui2")]
+
+[node name="book" parent="." unique_id=900928072 instance=ExtResource("5_1mdtp")]
+position = Vector2(758, 458)
+
+[node name="TvItem4" type="Sprite2D" parent="." unique_id=938183674]
+position = Vector2(825, 619)
+scale = Vector2(1, 0.40121952)
+texture = ExtResource("1_lwsos")
+
+[node name="NoteSheet" type="Sprite2D" parent="." unique_id=1187759765]
+position = Vector2(269, 20)
+scale = Vector2(0.48398438, 0.1904651)
+texture = ExtResource("4_6wlmq")
+
+[node name="shelf" type="Node2D" parent="." unique_id=1714616486]
+
+[node name="slot" parent="shelf" unique_id=690868832 instance=ExtResource("4_c68m4")]
+position = Vector2(78, 304)
+
+[node name="slot2" parent="shelf" unique_id=1225293263 instance=ExtResource("4_c68m4")]
+position = Vector2(182, 309)
+
+[node name="slot3" parent="shelf" unique_id=584938813 instance=ExtResource("4_c68m4")]
+position = Vector2(287, 308)
+
+[node name="slot4" parent="shelf" unique_id=1586391599 instance=ExtResource("4_c68m4")]
+position = Vector2(390, 307)
