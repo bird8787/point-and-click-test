@@ -11,6 +11,7 @@
 [sub_resource type="Theme" id="Theme_oerka"]
 
 [node name="Gui" type="Control" unique_id=1915369184]
+z_index = 1
 layout_mode = 3
 anchors_preset = 0
 size_flags_horizontal = 2
