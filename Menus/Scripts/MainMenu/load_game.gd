@@ -6,9 +6,9 @@ extends Button
 
 func _ready():
 	var save = getJsonAsDict("user://saveState.json")
-	#if save["New"]:
-		#self.disabled = true
-	#pass
+	if save["New"]:
+		self.disabled = true
+	
 
 func _on_pressed() -> void:
 	
