@@ -27,7 +27,7 @@ func _ready():
 	else:
 		resetUserData()
 	
-	if saveFile["New"] == 1.0:
+	if saveFile.has("New") and saveFile["New"] == 1.0:
 		load_game.disabled = true
 
 func getJsonAsDict(PATH: String):

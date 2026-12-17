@@ -6,7 +6,7 @@ extends Button
 
 func _ready():
 	var save = getJsonAsDict("user://saveState.json")
-	if save["New"]:
+	if save.has("New"):
 		self.disabled = true
 	
 
