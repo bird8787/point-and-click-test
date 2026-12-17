@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://pgjc3w41yc2j" path="res://Menus/Scripts/MainMenu/newGame.gd" id="10_iyni4"]
 [ext_resource type="Script" uid="uid://cm2t4ngopmqdx" path="res://Menus/Scripts/MainMenu/clear-save.gd" id="11_yv26u"]
 [ext_resource type="Script" uid="uid://br3m3l8kokeag" path="res://Menus/Scripts/MainMenu/settings.gd" id="12_iyni4"]
+[ext_resource type="AudioStream" uid="uid://7pke0a1yc7jr" path="res://assets/Unsettle(11_12_2026).mp3" id="13_ad25i"]
 [ext_resource type="Script" uid="uid://dfkgs4edbe7ly" path="res://Menus/Scripts/MainMenu/new_game.gd" id="13_iyni4"]
 [ext_resource type="PackedScene" uid="uid://svuiy4j06pg6" path="res://Menus/Scene/settings.tscn" id="13_j1hb8"]
 [ext_resource type="Script" uid="uid://mwyr474ufnc" path="res://Menus/Scripts/MainMenu/deny.gd" id="14_uu0yw"]
@@ -226,6 +227,11 @@ size_flags_vertical = 4
 theme = null
 text = "No"
 script = ExtResource("14_uu0yw")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=783629507]
+
+[node name="Unsettle(11122026)" type="AudioStreamPlayer" parent="." unique_id=2126140364]
+stream = ExtResource("13_ad25i")
 
 [connection signal="pressed" from="VBoxContainer/Clear Save" to="VBoxContainer/Clear Save" method="_on_pressed"]
 [connection signal="pressed" from="VBoxContainer/Settings" to="VBoxContainer/Settings" method="_on_pressed"]
